@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText android:id="@+id/editTo" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="To:" />
+    <EditText android:id="@+id/editSubject" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Subject:" />
+    <EditText android:id="@+id/editMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Message:" android:minLines="3" />
+
+    <Button android:id="@+id/btnPick" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pick Attachment" android:layout_marginTop="10dp" />
+    <TextView android:id="@+id/txtFilePath" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="No file selected" android:layout_margin="5dp" />
+
+    <Button android:id="@+id/btnSend" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Send Email" android:layout_marginTop="10dp" />
+
+</LinearLayout>

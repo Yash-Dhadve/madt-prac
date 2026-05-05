@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText android:id="@+id/editId" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Project ID" android:inputType="number" />
+    <EditText android:id="@+id/editName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Project Name" />
+    <EditText android:id="@+id/editDept" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Department" />
+    <EditText android:id="@+id/editCity" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="City" />
+
+    <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Add Project" android:onClick="addProject" />
+    <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="View All Projects" android:onClick="viewProjects" />
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@+id/textDisplay" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Records will appear here" android:textSize="16sp" />
+    </ScrollView>
+
+</LinearLayout>

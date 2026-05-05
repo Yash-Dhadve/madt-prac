@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText android:id="@+id/editCarId" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Car ID" android:inputType="number" />
+    <EditText android:id="@+id/editCarName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Car Name" />
+    <EditText android:id="@+id/editCarType" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Car Type (e.g. SUV)" />
+    <EditText android:id="@+id/editCarColor" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Car Color" />
+
+    <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Add Car" android:onClick="addCar" />
+    <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Show All Cars" android:onClick="viewCars" />
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@+id/textCarDisplay" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Car details will appear here" android:textSize="16sp" />
+    </ScrollView>
+
+</LinearLayout>
